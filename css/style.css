@@ -1,0 +1,77 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+p {
+  text-align: center;
+  padding: 5px;
+}
+table header h3 {
+  text-transform: capitalize;
+  color: hsl(266, 98%, 56%);
+  padding: 15px;
+}
+table {
+  width: 100%;
+  margin: auto;
+}
+td,
+tr {
+  table-layout: fixed;
+  border: 1px solid green;
+  text-transform: capitalize;
+  padding: 10px;
+  text-align: center;
+  background-color: #99999980;
+}
+th {
+  color: #9c6108fb;
+  background-color: rgba(128, 128, 128, 0.423);
+}
+.hero .header h1 {
+  font-size: 52px;
+  font-weight: 900;
+  background: linear-gradient(to right, #7f21fd 30%, #f89600);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-transform: capitalize;
+  padding-top: 15px;
+}
+.hero .header span {
+  font-size: 32px;
+  font-weight: 900;
+  background: linear-gradient(to right, #7f21fd 30%, #f89600);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+.hero .img img {
+  image-resolution: initial;
+  height: fit-content;
+}
+.about h3 {
+  text-transform: capitalize;
+  color: blue;
+}
+
+fieldset {
+  background-color: #eeeeee;
+  border: 1px solid #999;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #999;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+legend {
+  background-color: gray;
+  color: white;
+  padding: 5px 10px;
+}
+
+input {
+  margin: 5px;
+}
